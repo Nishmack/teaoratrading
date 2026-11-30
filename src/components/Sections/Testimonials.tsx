@@ -37,11 +37,11 @@ const TESTIMONIALS = [
 
 export function Testimonials() {
   return (
-    <section className="section testimonials">
+    <section className="section testimonials" aria-labelledby="testimonials-heading">
       <div className="container">
         <Reveal className="section-head">
           <span className="eyebrow">Restaurant Partners</span>
-          <h2>Trusted in Restaurant Kitchens</h2>
+          <h2 id="testimonials-heading">Trusted in Restaurant Kitchens</h2>
           <p className="m-in">Feedback from chefs and owners who stock Teaora for their daily service.</p>
           <p className="m-ae">Feedback from chefs and owners across Dubai and the UAE who stock Teaora for their daily service.</p>
         </Reveal>
