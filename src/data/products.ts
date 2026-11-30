@@ -1,4 +1,5 @@
 import type { Product } from '../lib/constants'
+import { assetUrl } from '../lib/assetUrl'
 
 export const PRODUCTS: Product[] = [
   {
@@ -9,7 +10,7 @@ export const PRODUCTS: Product[] = [
     note: 'Bold, brisk CTC dust for a deep kadak chai that holds its colour in every cup.',
     badge: 'Bestseller',
     thumb: 'tea',
-    image: '/products/royal-tea.jpg',
+    image: assetUrl('/products/royal-tea.jpg'),
     packs: [
       { size: '250g', price: 189 },
       { size: '500g', price: 349 },
@@ -24,7 +25,7 @@ export const PRODUCTS: Product[] = [
     note: 'Smooth Nilgiri blend with a fragrant aroma, ideal for strong morning tea.',
     badge: 'Nilgiri Blend',
     thumb: 'tea2',
-    image: '/products/neelagiri-tea.jpg',
+    image: assetUrl('/products/neelagiri-tea.jpg'),
     packs: [
       { size: '250g', price: 199 },
       { size: '500g', price: 389 },
@@ -39,7 +40,7 @@ export const PRODUCTS: Product[] = [
     note: 'Hill-grown Munnar dust with a bright, full-bodied liquor for everyday chai.',
     badge: 'Hill Estate',
     thumb: 'tea2',
-    image: '/products/munnar-tea.jpg',
+    image: assetUrl('/products/munnar-tea.jpg'),
     packs: [
       { size: '250g', price: 209 },
       { size: '500g', price: 379 },
@@ -55,7 +56,7 @@ export const PRODUCTS: Product[] = [
     badge: 'Strong Brew',
     badgeGreen: true,
     thumb: 'tea2',
-    image: '/products/assam-powder.jpg',
+    image: assetUrl('/products/assam-powder.jpg'),
     packs: [
       { size: '250g', price: 219 },
       { size: '500g', price: 399 },
@@ -71,7 +72,7 @@ export const PRODUCTS: Product[] = [
     badge: 'Fresh Pods',
     badgeGreen: true,
     thumb: 'cardamom',
-    image: '/products/cardamom.jpg',
+    image: assetUrl('/products/cardamom.jpg'),
     packs: [
       { size: '50g', price: 229 },
       { size: '100g', price: 439 },
@@ -86,7 +87,7 @@ export const PRODUCTS: Product[] = [
     note: 'Warm, sweet-woody quills that infuse curries, chai and baking with depth.',
     badge: 'Aromatic',
     thumb: 'cinnamon',
-    image: '/products/cinnamon.jpg',
+    image: assetUrl('/products/cinnamon.jpg'),
     packs: [
       { size: '100g', price: 149 },
       { size: '250g', price: 349 },
@@ -101,7 +102,7 @@ export const PRODUCTS: Product[] = [
     note: 'Almonds, cashews and walnuts, lightly roasted and sealed to keep every bite crisp.',
     badge: 'Premium Mix',
     thumb: 'nuts',
-    image: '/products/mixed-nuts.jpg',
+    image: assetUrl('/products/mixed-nuts.jpg'),
     packs: [
       { size: '250g', price: 399 },
       { size: '500g', price: 749 },
@@ -117,7 +118,7 @@ export const PRODUCTS: Product[] = [
     badge: 'Naturally Sweet',
     badgeGreen: true,
     thumb: 'figs',
-    image: '/products/figs-dates.jpg',
+    image: assetUrl('/products/figs-dates.jpg'),
     packs: [
       { size: '250g', price: 329 },
       { size: '500g', price: 619 },
