@@ -319,6 +319,9 @@
     display: grid;
     place-items: center;
   }
+  .filter-tab-icon:not(:has(svg)) {
+    display: none;
+  }
   .filter-tab-label { min-width: 0; }
   .filter-tab svg { width: 18px; height: 18px; }
   .filter-tab:hover { border-color: var(--gold); }
