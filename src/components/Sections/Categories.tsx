@@ -63,8 +63,10 @@ export function Categories() {
               aria-selected={filter === tab.filter}
               onClick={() => setFilter(tab.filter)}
             >
-              {tab.icon && <Icon id={tab.icon} />}
-              {tab.label}
+              <span className="filter-tab-icon" aria-hidden={tab.icon ? undefined : true}>
+                {tab.icon ? <Icon id={tab.icon} /> : null}
+              </span>
+              <span className="filter-tab-label">{tab.label}</span>
             </button>
           ))}
         </Reveal>
